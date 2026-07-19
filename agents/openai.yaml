@@ -1,0 +1,4 @@
+interface:
+  display_name: "明辰 Webscope"
+  short_description: "用清晰来源、事实核验和结构记录完成可信网页调研工作流"
+  default_prompt: "使用 $mingchen-webscope 调研这个问题，并给出可核验的来源和结论。"
